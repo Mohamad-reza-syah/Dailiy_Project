@@ -18,4 +18,4 @@ Skrip Python (`pandas` & `matplotlib`) untuk memvisualisasikan data bersih hasil
 ![Line Chart Pemasukan Harian](images/proyek_2/line_chart_pemasukan_perkota.png)
 
 ### 4. Dashboard Mini (Subplots)
-![Dashboard Mini Subplots](images/proyek_2/Subplots_pemasukan_perkota.png)
+![Dashboard Mini Subplots](images/proyek_2/subplots_pemasukan_perkota.png)
